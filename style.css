@@ -43,3 +43,20 @@ a:hover {
 ul li {
     margin-bottom: 12px;
 }
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    background-color: #ffffff;
+}
+
+th,
+td {
+    border: 1px solid #333333;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #e8f1f8;
+}
